@@ -1,0 +1,20 @@
+[
+    {
+        "Subject": "Mathematics",
+        "Description": "Complete exercise 5.2 - Algebra",
+        "Deadline": "2026-06-24",
+        "Completion Status": false
+    },
+    {
+        "Subject": "History",
+        "Description": "Read Chapter 4 and summarize",
+        "Deadline": "2026-06-20",
+        "Completion Status": false
+    },
+    {
+        "Subject": "Physics",
+        "Description": "Lab report on electricity",
+        "Deadline": "2026-06-20",
+        "Completion Status": true
+    }
+]
